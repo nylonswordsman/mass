@@ -50,6 +50,7 @@ lastly, and only lastly because i need the room at the bottom for this list, VNV
 * *Honour* (6th dungeon's theme)
 * *Precipice* (7th dungeon's theme)
 * *Savior (Vox)* (final dungeon's theme)
+* *Suffer* (secret dungeon's theme)
 * an instrumental of *Kingdom* that can be found [here](https://youtu.be/EZej7poPqxs?si=atsH3SDUq4cPI58E) ripped and de-vocaled by Caritas (boss theme 1)
 * *Kingdom* (boss theme 2)
 * *Secluded Spaces* (post-dungeon-boss theme)
