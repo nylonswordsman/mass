@@ -4,7 +4,7 @@ Unfortunately, you can't just download this repo off of Github, extract it, and 
 #### Windows
 1. Download [Git Bash (insert link!)](h), if you don't already have it installed.
 2. Open Git Bash. Type `cd ~/Documents` and press enter.
-      * Make sure to not copy-paste or shift+insert! You'll have to type commands into Git Bash manually.
+      * Make sure to not copy-paste! You'll have to type commands into Git Bash manually.
 3. Type `git clone https://github.com/nylonswordsman/mass` and press enter.
 4. Go to your Documents directory in File Explorer.
       * Make sure you're in the `Documents` folder and not OneDrive!
@@ -46,7 +46,7 @@ lastly, and only lastly because i need the room at the bottom for this list, VNV
 * *Tomorrow Never Comes* (2nd dungeon's theme)
 * *Rubicon* (3rd dungeon's theme)
 * *Solitary (Signals Version)* (4th dungeon's theme)
-* *Beloved* (5th dungeon's theme)
+* *Beloved (Grey Dawn)* (5th dungeon's theme)
 * *Honour* (6th dungeon's theme)
 * *Precipice* (7th dungeon's theme)
 * *Savior (Vox)* (final dungeon's theme)
